@@ -1,3 +1,4 @@
+//button
 document.querySelectorAll(".verse-toggle").forEach(botao => {
     botao.addEventListener("click", () => {
         const cartao = botao.closest(".verse-card");
@@ -10,4 +11,11 @@ document.querySelectorAll(".verse-toggle").forEach(botao => {
         botao.setAttribute("aria-expanded", fechado);
         seta.textContent = fechado ? "−" : "+";
     });
+});
+
+//navbar
+const navbar = document.getElementById('navbar');
+
+window.addEventListener('scroll', () => {
+  navbar.classList.toggle('hidden', window.scrollY > 0);
 });
